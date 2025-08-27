@@ -3,7 +3,7 @@ from flask import render_template
 from flask import request
 from dotenv import load_dotenv
 from flask import redirect
-#from flask_restful import Resource, Api
+from flask_restful import Resource, Api
 
 
 load_dotenv()  # take environment variables
